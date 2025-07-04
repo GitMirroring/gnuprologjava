@@ -36,8 +36,8 @@ Ant Buildfile for GNU Prolog for Java.
 		<property name="url.website" value="http://www.gnu.org/software/gnuprologjava/" />
 
 		<property name="version" value="${gnu.prolog.version.major}.${gnu.prolog.version.minor}.${gnu.prolog.version.revision}" />
-		<property name="ant.build.javac.target" value="1.6" />
-		<property name="ant.build.javac.source" value="1.6" />
+		<property name="ant.build.javac.target" value="1.8" />
+		<property name="ant.build.javac.source" value="1.8" />
 
 		<property name="java.debug" value="off" />
 
@@ -281,7 +281,7 @@ Expect: "sec74.pl:LL:CC: predicate is not discontiguous" this is supposed to hap
 	<target name="regenerate-parser" depends="init">
 		<javacc target="src/gnu/prolog/io/parser/TermParser.jj"
 			outputdirectory="src/gnu/prolog/io/parser/gen/"
-			jdkversion="1.6" javacchome="${javacc.home}" debugparser="${javacc.debug}" />
+			jdkversion="1.8" javacchome="${javacc.home}" debugparser="${javacc.debug}" />
 	</target>
 </project>
 

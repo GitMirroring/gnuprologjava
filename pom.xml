@@ -1,5 +1,5 @@
 <!--
-This is used in order to allow sonar to analyse the code and find flaws.
+This is used in order to allow  to analyse the code and find flaws.
 GNU Prolog for Java does not use maven for anything else.
  -->
 <project xmlns="http://maven.apache.org/POM/4.0.0"
